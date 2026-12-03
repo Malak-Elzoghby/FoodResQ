@@ -1,0 +1,21 @@
+Type of Food,Event Type,Safe Consumed per Guest
+Baked Goods,Birthday,1.2954545454545454
+Baked Goods,Corporate,1.2954545454545454
+Baked Goods,Social Gathering,1.2806818181818183
+Baked Goods,Wedding,1.2833333333333334
+Dairy Products,Birthday,1.2666666666666666
+Dairy Products,Corporate,1.2954545454545454
+Dairy Products,Social Gathering,1.2954545454545454
+Dairy Products,Wedding,1.2653333333333334
+Fruits,Birthday,1.254655172413793
+Fruits,Corporate,1.2954545454545454
+Fruits,Social Gathering,1.2954545454545454
+Fruits,Wedding,1.2954545454545454
+Meat,Birthday,1.2781818181818183
+Meat,Corporate,1.2833333333333334
+Meat,Social Gathering,1.2954545454545454
+Meat,Wedding,1.2924242424242425
+Vegetables,Birthday,1.2628623188405799
+Vegetables,Corporate,1.2954545454545454
+Vegetables,Social Gathering,1.2897727272727273
+Vegetables,Wedding,1.2521551724137931
