@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+joblib
+matplotlib
+requests
+scikit-learn==1.8.0
+xgboost==3.2.0
