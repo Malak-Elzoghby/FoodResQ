@@ -4,7 +4,7 @@ An end-to-end Machine Learning application that predicts restaurant food waste, 
 
 🔗 Live Demo: https://smart-food-waste-intelligence-ljsejeeudpxpfyqkc6utwt.streamlit.app/
 
-🔗 GitHub Repository: https://github.com/Ashutosh-dutta07/Smart-Food-Waste-Intelligence
+🔗 GitHub Repository: https://github.com/Malak-Elzoghby/DEPI-Capstone-Project-.git
 
 📌 Project Overview
 
